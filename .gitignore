@@ -1,0 +1,17 @@
+.env*
+*.pem
+*.key
+*.log
+*.pbix
+*.dbc
+*.parquet
+*.csv
+!data/sample/**/*.csv
+!config/regions.csv
+data/raw/
+outputs/
+.databricks/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
