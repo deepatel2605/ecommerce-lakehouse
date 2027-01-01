@@ -1,0 +1,2 @@
+# Local audit and tests use Python 3.10+ standard library only.
+# Databricks supplies Spark, PySpark, Delta Lake and dbutils.

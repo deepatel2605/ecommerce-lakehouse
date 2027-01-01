@@ -1,0 +1,2 @@
+product_id,sku,category_code,brand_code,color,size,material,weight_grams,length_cm,width_cm,height_cm,rating_count
+P1,SKU1,toy,b1,Blue,S,Coton,200g,"2,5",3,4,-2

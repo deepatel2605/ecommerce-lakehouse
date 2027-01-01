@@ -1,0 +1,4 @@
+dt,order_ts,customer_id,order_id,item_seq,product_id,quantity,unit_price_currency,unit_price,discount_pct,tax_amount,channel,coupon_code
+2025-08-01,01-08-2025 12:30,C1,O1,1,P1,Two,USD,$10,10%,1,web,SAVE
+2025-08-01,01-08-2025 12:30,C1,O1,1,P1,Two,USD,$10,10%,1,web,SAVE
+2025-08-01,2025-08-01 12:35:00,C1,O2,1,P1,1,INR,10,0%,0,app,

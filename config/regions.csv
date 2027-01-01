@@ -1,0 +1,36 @@
+country,state,region
+India,MH,West
+India,GJ,West
+India,RJ,West
+India,KA,South
+India,TN,South
+India,TS,South
+India,AP,South
+India,KL,South
+India,UP,North
+India,WB,North
+India,DL,North
+Australia,VIC,SouthEast
+Australia,WA,West
+Australia,NSW,East
+Australia,QLD,NorthEast
+United Kingdom,ENG,England
+United Kingdom,WLS,Wales
+United Kingdom,NIR,Northern Ireland
+United Kingdom,SCT,Scotland
+United States,MA,NorthEast
+United States,FL,South
+United States,NJ,NorthEast
+United States,CA,West
+United States,NY,NorthEast
+United States,TX,South
+United Arab Emirates,AUH,Abu Dhabi
+United Arab Emirates,DU,Dubai
+United Arab Emirates,SHJ,Sharjah
+Singapore,SG,Singapore
+Canada,BC,West
+Canada,AB,West
+Canada,ON,East
+Canada,QC,East
+Canada,NS,East
+Canada,IL,Other
